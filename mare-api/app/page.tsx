@@ -103,7 +103,7 @@ export default function Home() {
           <li><a href="#how">How it works</a></li>
           <li><a href="#endpoints">Endpoints</a></li>
           <li><a href="#actions">Actions</a></li>
-          <li><a href="mailto:michael@mentorium.app" className="nav-cta">Get a key →</a></li>
+          <li><a href="mailto:michaelmbelaly@gmail.com" className="nav-cta">Get a key →</a></li>
         </ul>
       </nav>
 
@@ -112,7 +112,7 @@ export default function Home() {
         <h1 className="hero-title">The learning engine that knows <em>why</em> a student is struggling.</h1>
         <p className="hero-subtitle">MARE is a drop-in adaptive learning API. Send it evidence events. Get back mastery scores, misconception tags, and precise teaching mode recommendations. No black box — pure, auditable math.</p>
         <div className="hero-actions">
-          <a href="mailto:michael@mentorium.app" className="btn-primary">Request API access →</a>
+          <a href="mailto:michaelmbelaly@gmail.com" className="btn-primary">Request API access →</a>
           <a href="#how" className="btn-secondary">See how it works</a>
         </div>
       </section>
@@ -228,13 +228,13 @@ export default function Home() {
         <div className="cta-inner">
           <h2 className="cta-title">Ready to build <em>adaptive</em> learning?</h2>
           <p className="cta-body">MARE is available for licensing. Flat monthly pricing per platform. Arabic-first, curriculum-agnostic, fully auditable.</p>
-          <a href="mailto:michael@mentorium.app" className="cta-email">Get your API key →</a>
+          <a href="mailto:michaelmbelaly@gmail.com" className="cta-email">Get your API key →</a>
         </div>
       </div>
 
       <footer>
         <div className="footer-logo">MARE API</div>
-        <div className="footer-note">Built by Mentorium · michael@mentorium.app</div>
+        <div className="footer-note">Built by Mentorium · michaelmbelaly@gmail.com</div>
       </footer>
     </main>
   );
